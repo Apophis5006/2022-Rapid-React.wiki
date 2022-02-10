@@ -9,7 +9,13 @@ For windows use this download link to install it
 
 https://git-scm.com/download/win
 ## Login To Github
-I will add this section later, probably on another page
+
+Note: This method is the method I use, but it may be insecure. Do more research before trusting this.
+* Go to your GitHub settings
+* Go to Developer settings then Personal Access Token
+* Create a new Token, and Copy the token
+* open terminal and when you want to push to the repo, login using your username and the token
+
 
 ## To Download
 * Create New Wpilib project using extension
