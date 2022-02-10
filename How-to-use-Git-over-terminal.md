@@ -1,0 +1,34 @@
+# To start working with the repo
+## Make Sure Git is installed
+
+For macOS, it is already installed
+
+For Linux, it is either already installed, or you can get it from your package manager
+
+For windows use this download link to install it
+
+https://git-scm.com/download/win
+## Login To Github
+I will add this section later, probably on another page
+
+## To Download
+* Create New Wpilib project using extension
+* Use Template Timed Robot
+* open a terminal in the project directory
+
+Run the following commands in the terminal
+
+* git init
+* git remote add origin https://github.com/Apophis5006/2022-Rapid-React.git
+* git fetch
+* git checkout origin/main -ft
+
+## To add files to Github over the Terminal
+*  git add -A
+*  git commit -m "put the message for the commit here"
+*  git push
+
+## To change branch in Terminal
+* git checkout [branch name]
+
+
