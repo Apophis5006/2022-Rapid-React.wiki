@@ -23,6 +23,14 @@ Run the following commands in the terminal
 * git fetch
 * git checkout origin/main -ft
 
+## How to download updates to repo
+Directly to files
+* git pull
+
+First to local repo, then to files
+* git fetch (for updating local repo)
+* git merge (updates files)
+
 ## To add files to Github over the Terminal
 *  git add -A
 *  git commit -m "put the message for the commit here"
