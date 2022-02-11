@@ -1,11 +1,7 @@
 # Welcome to the 2022-Rapid-React wiki!
-## Installation 
 
-[Installing Tools](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-install-Tools)
+## [Installing Tools](https://github.com/Apophis5006/2022-Rapid-React/wiki/Installation)
 
-## Use of Software
+## [Tutorials](https://github.com/Apophis5006/2022-Rapid-React/wiki/Tutorials)
 
-[How to Use Git](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-use-Git)
-
-## Use of Libraries
-[Libraries](https://github.com/Apophis5006/2022-Rapid-React)
+## [Libraries](https://github.com/Apophis5006/2022-Rapid-React)
