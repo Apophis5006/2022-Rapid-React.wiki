@@ -3,9 +3,11 @@
 
 [Installing Tools](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-install-Tools)
 
-## Use of Software
+## Tutorials
 
 [How to Use Git](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-use-Git)
 
-## Use of Libraries
+[Github Sections](https://github.com/Apophis5006/2022-Rapid-React/wiki/Github-Sections)
+
+## Documentation
 [Libraries](https://github.com/Apophis5006/2022-Rapid-React)
