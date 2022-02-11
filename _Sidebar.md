@@ -4,4 +4,3 @@
 
 [Documentation](https://github.com/Apophis5006/2022-Rapid-React/wiki/Documentation)
 
-[
