@@ -19,7 +19,7 @@ Note: This method is the method I use, but it may be insecure. Do more research 
 
 ## To Download
 * Create New Wpilib project using extension
-* Use Template Timed Robot
+* Use Template C++ Timed Robot
 * open a terminal in the project directory
 
 Run the following commands in the terminal
