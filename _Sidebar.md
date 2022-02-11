@@ -1,15 +1,12 @@
 # [Home](https://github.com/Apophis5006/2022-Rapid-React/wiki/home)
 
-# [Tutorials](https://github.com/Apophis5006/2022-Rapid-React/wiki/Tutorials)
+## Installation 
 
-[Installation](https://github.com/Apophis5006/2022-Rapid-React/wiki/Installation)
+[Installing Tools](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-install-Tools)
 
-[Using Git/Github](https://github.com/Apophis5006/2022-Rapid-React/wiki/GithubUsage)
+## Use of Software
 
-[Using WpiLib](https://github.com/Apophis5006/2022-Rapid-React/wiki/LearnWpiLib)
+[How to Use Git](https://github.com/Apophis5006/2022-Rapid-React/wiki/How-to-use-Git)
 
-
-
-# [Documentation](https://github.com/Apophis5006/2022-Rapid-React/wiki/Documentation)
-
-
+## Use of Libraries
+[Libraries](https://github.com/Apophis5006/2022-Rapid-React)
