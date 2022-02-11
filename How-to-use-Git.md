@@ -29,6 +29,8 @@ Run the following commands in the terminal
 * git fetch
 * git checkout origin/main -ft
 
+# Useful Commands
+
 ## How to download updates to repo
 Directly to files
 * git pull
